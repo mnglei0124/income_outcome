@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "789967313849",
+    "project_id": "income-outcome-81872",
+    "storage_bucket": "income-outcome-81872.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:789967313849:android:4f5094cb0a8a0254ad7468",
+        "android_client_info": {
+          "package_name": "com.katsuo.finance"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "789967313849-e8pi5qu21bdguv246ol995i8ed50fuhn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.katsuo.finance",
+            "certificate_hash": "8e7274afdcb8e7b1950499fe703203f609a27006"
+          }
+        },
+        {
+          "client_id": "789967313849-bhkr73qqcqvtp4j9a12l1p54nfe026cr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZF7How-jQr9Chu8OPdrJDetpPIk_8USc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "789967313849-bhkr73qqcqvtp4j9a12l1p54nfe026cr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
